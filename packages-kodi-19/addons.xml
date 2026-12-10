@@ -135,7 +135,7 @@
 	</extension>
 </addon>
 
-<addon id="script.module.slyguy" name="SlyGuy Common" provider-name="SlyGuy" version="0.86.96-mod1">
+<addon id="script.module.slyguy" name="SlyGuy Common" provider-name="SlyGuy" version="0.87.9-mod1">
   <requires>
     <import addon="slyguy.dependencies" version="0.0.30"/>
     <!-- <import addon="repository.slyguy" version="0.0.9"/> -->
@@ -151,7 +151,7 @@
     <license></license>
     <language></language>
     <website></website>
-    <news>Fix session recursion errors. thanks @mcinteerj</news>
+    <news>Improve callbacks</news>
     <assets>
       <icon>icon.png</icon>
       <fanart>fanart.jpg</fanart>
@@ -211,9 +211,9 @@
   </extension>
 </addon>
 
-<addon id="slyguy.disney.plus" name="Disney+" provider-name="Slyguy" version="0.20.33-mod2">
+<addon id="slyguy.disney.plus" name="Disney+" provider-name="Slyguy" version="0.20.34-mod1">
   <requires>
-    <import addon="script.module.slyguy" version="0.86.49"/>
+    <import addon="script.module.slyguy" version="0.87.9"/>
     <import addon="script.module.ttml2ssa" version="0.3.4" />
   </requires>
   <extension point="xbmc.python.pluginsource" library="default.py" provides="video">
@@ -239,7 +239,7 @@ Wymagana subskrypcja.</description>
     <license></license>
     <language></language>
     <website></website>
-    <news>Add back forced subs</news>
+    <news>Fix playback position syncing</news>
     <assets>
       <icon>icon.png</icon>
       <fanart>fanart.jpg</fanart>
