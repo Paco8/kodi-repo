@@ -1,6 +1,31 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <addons>
 
+<addon id="plugin.video.mediasetinfinity" name="Mediaset Infinity España" version="0.8.5" provider-name="Paco8">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+    <import addon="script.module.requests" version="2.22.0"/>
+    <import addon="inputstream.adaptive" version="19.0.0"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="default.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Mediaset Infinity Spain (formerly Mitele) on Kodi</summary>
+    <summary lang="es_ES">Mediaset Infinity España (antes Mitele) en Kodi</summary>
+    <description lang="en_GB">Unofficial add-on to watch Mediaset Infinity Spain with your own account or as a guest (free content only). Playback through inputstream.adaptive (Widevine when the content requires it). Not the Italian service.</description>
+    <description lang="es_ES">Addon no oficial para ver Mediaset Infinity España con tu propia cuenta o como invitado (solo contenido gratuito). Reproducción con inputstream.adaptive (Widevine cuando el contenido lo requiera). No es el servicio de Italia.</description>
+    <disclaimer lang="en_GB">Unofficial add-on, not affiliated with Mediaset España. It respects DRM and the service's subscriptions.</disclaimer>
+    <disclaimer lang="es_ES">Addon no oficial, sin relación con Mediaset España. Respeta el DRM y las suscripciones del servicio.</disclaimer>
+    <platform>all</platform>
+    <language>es en</language>
+    <assets>
+      <icon>icon.png</icon>
+    </assets>
+    <news>0.8.5: nuevo diseño del diálogo de donación. 0.8.4: opción para invitar a un café. 0.8.3: corregido el error 400 en las noticias. 0.8.2: nuevo identificador plugin.video.mediasetinfinity; textos traducibles en inglés y español. 0.8.1: canales de pago marcados y mensaje claro cuando falta suscripción. 0.8.0: modo invitado (sin cuenta, solo contenido gratuito); todo en español. 0.7.4: opción Cerrar sesión; quitadas las opciones de prueba. 0.7.3: icono del addon. 0.7.2: título completo en color y [Infinity+] al principio. 0.7.1: los contenidos de pago se marcan con [Infinity+]. 0.7.0: directos (canales de TV, con DASH+Widevine). 0.6.0: búsqueda de series y películas. 0.5.0: series (categorías, temporadas y episodios). 0.4.0: Cine y otros listados con carátulas y paginación.</news>
+  </extension>
+</addon>
+
 <addon id="plugin.video.movistarplus"
        name="Movistar+"
        version="1.0.1"
